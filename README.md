@@ -39,8 +39,8 @@ Then open http://localhost:8000.
 
 ## Custom domain (after the Student Pack unlocks)
 
-1. Register the domain (Namecheap `.me` or `.TECH`).
-2. Repo → Settings → Pages → Custom domain → enter `yourdomain.me`. GitHub adds a `CNAME` file.
+1. Register `jacksonfranklin.me` free through the Student Pack (Namecheap, nc.me).
+2. Repo → Settings → Pages → Custom domain → enter `jacksonfranklin.me`. GitHub adds a `CNAME` file.
 3. At the registrar, add these DNS records:
    - `A` records for `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - `CNAME` for `www` → `tepidtakes.github.io`
@@ -54,6 +54,6 @@ Add these at the registrar alongside the records above. They don't conflict with
 - `MX` records: `mx.zoho.com` (10), `mx2.zoho.com` (20), `mx3.zoho.com` (50)
 - `TXT` SPF: `v=spf1 include:zohomail.com ~all`
 - `TXT` DKIM (Zoho generates it)
-- `TXT` DMARC on `_dmarc`: `v=DMARC1; p=none; rua=mailto:hello@yourdomain.me`
+- `TXT` DMARC on `_dmarc`: `v=DMARC1; p=none; rua=mailto:hello@jacksonfranklin.me`
 
 Then set `email` in `content.js` to your new address.
