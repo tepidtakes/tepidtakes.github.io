@@ -328,7 +328,7 @@ window.SITE = {
       stack: ["TypeScript", "Node.js + Express", "React + Vite", "MapLibre", "SQLite"],
       oneLiner: "A map-first research terminal for geopolitics, economies, markets, companies, and people, with notes, positions, and catalyst forecasts linked to every entity.",
       from: ["software"],
-      links: { github: "", live: "" },
+      links: { github: "https://github.com/tepidtakes/global-intelligence-terminal", live: "" },
       sections: [
         { h: "What it does", p: "Click any country, U.S. state, or county and get one profile that pulls live data from 20+ public sources, from the World Bank, IMF, and central banks to SEC EDGAR, sanctions lists, and GDELT news. Every number shows its source, period, and retrieval time, and missing data says “no data” instead of quietly showing 0." },
         { h: "What’s in it", list: [
